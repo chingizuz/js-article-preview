@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Article Preview — Share Fix</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="wrapper">
+      <figure class="wrapper-image">
+        <img src="images/article.jpg" alt="Article image">
+      </figure>
+
+      <div class="wrapper-info">
+        <div class="txt">
+            <h1>Shift the overall look and feel by adding these wonderful touches</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum, doloremque.</p>
+        </div>
+
+        <div class="profile">
+          <img src="images/avatar.jpg" alt="Author avatar">
+          <figcaption>
+            <h2>Michelle Appleton</h2>
+            <p>28 Jun 2025</p>
+          </figcaption>
+
+          <!-- share block -->
+          <div class="share" aria-label="Share article">
+            <button class="button-share" aria-expanded="false" aria-controls="share-panel">
+              <i class="fa-solid fa-share"></i>
+            </button>
+
+            <div class="social-media" id="share-panel" aria-hidden="true" role="dialog" aria-label="Share links">
+              <span>SHARE</span>
+              <a href="#" title="Share on Facebook" aria-label="Share on Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+              <a href="#" title="Share on Twitter" aria-label="Share on Twitter">
+                <i class="fa-brands fa-twitter"></i>
+              </a>
+              <a href="#" title="Share on Pinterest" aria-label="Share on Pinterest">
+                <i class="fa-brands fa-pinterest"></i>
+              </a>
+            </div>
+          </div>
+          <!-- end share -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
